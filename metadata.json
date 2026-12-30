@@ -1,0 +1,6 @@
+{
+  "name": "EVIDENCE GUARD",
+  "description": "Digital Evidence Authenticity Verification Framework by Team TMM — register, preserve, examine, and verify digital evidence with SHA-256 fingerprinting, metadata analysis, Error Level Analysis, tamper-evident chain of custody, and PDF reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

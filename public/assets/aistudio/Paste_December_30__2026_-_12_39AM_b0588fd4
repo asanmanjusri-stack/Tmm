@@ -1,0 +1,878 @@
+# BUILD A COMPLETE CYBERSECURITY PRODUCT: EVIDENCE GUARD
+
+Act as a senior full-stack developer, cybersecurity engineer, digital forensics specialist, database architect and professional UI/UX designer.
+
+I want you to build a complete, functional, professional cybersecurity web application called **EVIDENCE GUARD**.
+
+This is a completely NEW project. Build it from the ground up with a new application structure, new backend, new database and new deployment.
+
+**IMPORTANT: I am NOT asking you to edit, modify or continue any of my previous websites.**
+
+The following websites are provided ONLY as references:
+
+- Original functional reference: https://trueprint-evidence-check.lovable.app
+- Design and additional feature reference: https://evidence-guard-signal-forge.lovable.app
+
+Use the first website to understand the functionality and features I want to retain and improve. Use the second website to understand the visual direction and additional interface ideas.
+
+Do not edit, connect to, overwrite or depend on either existing website.
+
+The objective is to create a working product prototype that could be demonstrated to cybersecurity companies, digital forensic organisations, investigators and potential commercial partners.
+
+**The application must be functional, secure, responsive and easy to use. Do not build merely a visual demonstration.**
+
+---
+
+# 1. PRODUCT IDENTITY AND BRANDING
+
+Product name: EVIDENCE GUARD
+
+Team identity: TMM
+
+Product purpose:
+
+EVIDENCE GUARD is a Digital Evidence Authenticity Verification Framework designed to help investigators register, preserve, examine and verify digital evidence while maintaining a traceable record of its handling and verification history.
+
+Use the following brand identity:
+
+- Product name: EVIDENCE GUARD
+- Professional cybersecurity identity.
+- Modern and trustworthy appearance.
+- Tagline and supporting brand text can be incorporated where appropriate:
+  - "Zaroorat Se Zidd Tak."
+  - "Simplifying Transport. Empowering Business." must NOT be used; that belongs to another project.
+
+LOGO INSTRUCTION:
+
+I will upload the official TMM / EVIDENCE GUARD logo image separately.
+
+Use the uploaded image as the official logo throughout the application, including the landing page, navigation, login pages, dashboards and PDF reports wherever appropriate.
+
+Do not recreate, redesign, replace or invent another logo. Preserve the uploaded logo's original appearance and proportions. Adjust its display size to fit the interface.
+
+---
+
+# 2. VISUAL DESIGN AND USER EXPERIENCE
+
+Create a premium, modern cybersecurity interface.
+
+Design direction:
+
+- Black and dark charcoal backgrounds.
+- Neon green highlights and accents.
+- Professional typography.
+- Modern cards and dashboards.
+- Clean data tables.
+- Professional icons.
+- Clear status indicators.
+- Subtle animations and transitions.
+- Consistent spacing and visual hierarchy.
+
+The interface should look like a genuine digital forensics and cybersecurity product rather than a generic website template.
+
+Avoid excessive animations, unnecessary decorative elements and overcrowded screens.
+
+The application must be responsive and work properly on:
+
+- Desktop and laptops.
+- Tablets.
+- Mobile phones.
+
+Navigation must be intuitive, even for someone using the application for the first time.
+
+Provide clear loading indicators, success messages, error messages, confirmation dialogs and empty states.
+
+---
+
+# 3. APPLICATION ARCHITECTURE AND BACKEND
+
+Build a real full-stack application.
+
+Use a suitable cloud backend such as Supabase or Lovable Cloud, depending on the integrations and capabilities available in the new project.
+
+Before implementation:
+
+1. Establish the application architecture.
+2. Select the backend and database.
+3. Configure authentication.
+4. Configure private cloud file storage.
+5. Establish database relationships and access policies.
+6. Plan secure evidence processing.
+
+The application must use:
+
+- Real database records.
+- Real authentication.
+- Private cloud storage.
+- Backend-enforced access control.
+- Secure file upload and download.
+- Server-side validation.
+- Protected evidence reference records.
+
+Do not use browser local storage as the permanent database or secure storage for evidence.
+
+Temporary browser state may be used for interface preferences, but evidence, user accounts, hashes, verification records and audit events must be stored in the backend.
+
+Keep credentials and secret keys out of frontend code.
+
+---
+
+# 4. LANDING PAGE
+
+Create a professional public landing page.
+
+Include:
+
+- EVIDENCE GUARD branding and uploaded logo.
+- A clear introduction to the product.
+- The problem it addresses.
+- How the framework works.
+- Main product capabilities.
+- Evidence registration and verification workflow.
+- Security and chain-of-custody explanation.
+- Appropriate calls to action.
+- Investigator Login.
+- Investigator Registration.
+- Separate Administrator Login.
+
+The landing page should explain the product clearly to someone who has never used it.
+
+Do not expose private dashboard information or administrative features to visitors.
+
+---
+
+# 5. TWO DIFFERENT USER EXPERIENCES
+
+This is a major requirement.
+
+The application must have two separate role-based interfaces.
+
+## A. CREATOR / ADMIN DASHBOARD
+
+Create a separate, secure Creator/Admin Dashboard.
+
+This dashboard is intended for the project creators and authorised platform administrators.
+
+It should have a professional administrative interface.
+
+Features:
+
+1. Total registered investigators.
+2. Active and suspended accounts.
+3. Total registered evidence records.
+4. Total successful verifications.
+5. Total mismatches.
+6. Recent platform activity.
+7. Investigator account management.
+8. Evidence activity overview.
+9. Platform settings.
+10. System status and error monitoring.
+11. Administrative audit logs.
+
+Admin account management:
+
+- View registered investigator accounts.
+- Activate or suspend accounts.
+- Manage authorised administrative users.
+- View account creation dates and account status.
+- Monitor user activity.
+- Apply appropriate permissions.
+
+Administrators should be able to monitor the platform without automatically having unrestricted access to the contents of every investigator's evidence. Evidence access must follow explicit permissions and be audited.
+
+## B. INVESTIGATOR / USER DASHBOARD
+
+Create a separate investigator dashboard.
+
+This is the main workspace for individual investigators.
+
+Include:
+
+- Overview dashboard.
+- Register New Evidence.
+- Upload Evidence.
+- Verify Evidence.
+- Evidence Footprint.
+- Metadata Analysis.
+- Error Level Analysis.
+- Chain of Custody.
+- Verification History.
+- Evidence Search.
+- PDF Reports.
+- Profile and Account Settings.
+
+Investigators should only access their own evidence and evidence explicitly shared or authorised for them.
+
+Both dashboards must have different navigation, permissions, data visibility and functionality.
+
+---
+
+# 6. AUTHENTICATION AND ADMINISTRATOR SECURITY
+
+Implement real authentication.
+
+INVESTIGATOR AUTHENTICATION:
+
+- Individual account registration.
+- Name and email.
+- Secure password creation.
+- Login.
+- Logout.
+- Password reset.
+- Account management.
+- Session management.
+
+ADMIN AUTHENTICATION:
+
+The Creator/Admin Dashboard must have a separate protected login.
+
+Requirements:
+
+1. Admin accounts must be created through a secure initial setup process.
+2. There must not be a public Create Admin Account option.
+3. Only authorised admin accounts can enter the administrative dashboard.
+4. Admin permissions must be enforced by the backend.
+5. Protect administrative routes against direct URL access.
+6. Prevent investigators from gaining admin permissions by changing frontend values or requests.
+7. Secure password handling.
+8. Secure session management and session expiration.
+9. Password reset and logout functionality.
+10. Log important administrative actions.
+
+Use the authentication provider's secure password handling. Never store plain-text passwords.
+
+If an initial admin setup requires a server-side secret or environment variable, clearly explain how to configure it.
+
+Do not hardcode an easily discoverable administrator password in the application.
+
+---
+
+# 7. EVIDENCE UPLOAD AND FORMAT SUPPORT
+
+The platform should support major digital evidence categories.
+
+IMAGE FORMATS:
+- JPG
+- JPEG
+- PNG
+- TIFF
+- Other technically supported image formats.
+
+VIDEO FORMATS:
+- MP4
+- MOV
+- AVI
+- Other technically supported video formats.
+
+AUDIO FORMATS:
+- MP3
+- WAV
+- M4A
+- Other technically supported audio formats.
+
+DOCUMENT FORMATS:
+- PDF
+- DOCX
+- Other technically supported document formats.
+
+Implement appropriate file validation, MIME-type checks, file-size limits and secure upload handling.
+
+The interface should identify the uploaded file type automatically.
+
+Do not accept a file merely because its extension has been renamed.
+
+If a format is unsupported, display a clear explanation rather than pretending to process it.
+
+Store original evidence securely in private cloud storage.
+
+Do not modify the original uploaded evidence during analysis.
+
+Preserve its original bytes and calculate its reference hash before any processing or conversion.
+
+---
+
+# 8. DIGITAL EVIDENCE REGISTRATION
+
+Implement a complete evidence registration workflow.
+
+When an investigator registers evidence:
+
+1. Upload the original evidence file.
+2. Validate the file.
+3. Generate a unique Evidence ID.
+4. Calculate its SHA-256 cryptographic hash.
+5. Extract available metadata.
+6. Record file name, format and size.
+7. Record registration date and time.
+8. Associate the record with the investigator.
+9. Store the original evidence in private cloud storage.
+10. Store its reference hash and registration details securely.
+11. Create the initial chain-of-custody event.
+12. Display the completed registration details.
+
+Each evidence item must have a permanent individual record.
+
+The unique Evidence ID should make it easy to identify and retrieve the evidence later.
+
+Do not generate duplicate IDs.
+
+If registration fails, handle the error safely and do not leave incomplete or misleading records.
+
+---
+
+# 9. DIGITAL EVIDENCE FOOTPRINT
+
+This is one of the core features of EVIDENCE GUARD.
+
+For every registered evidence item, generate and maintain a Digital Evidence Footprint.
+
+The footprint should contain:
+
+- Unique Evidence ID.
+- Original file name.
+- File type and format.
+- File size.
+- SHA-256 digital fingerprint.
+- Available metadata.
+- Registration timestamp.
+- Registered investigator.
+- Original storage reference.
+- Verification history.
+- Chain-of-custody history.
+
+Metadata may include:
+
+For images:
+- Creation date, if available.
+- Camera or device information, if available.
+- Dimensions.
+- Format.
+- EXIF information, where present.
+
+For videos:
+- Duration.
+- Resolution.
+- Frame rate.
+- Codec.
+- Available creation metadata.
+
+For audio:
+- Duration.
+- Format.
+- Codec.
+- Available recording and media metadata.
+
+For documents:
+- Document format.
+- Creation and modification metadata, if available.
+- Author information, if available.
+- Other supported properties.
+
+Clearly distinguish between metadata that is available, missing, unsupported or potentially modified.
+
+IMPORTANT TERMINOLOGY:
+
+- Digital Fingerprint means the cryptographic hash, such as SHA-256.
+- Digital Evidence Footprint means the broader identity and history record of an evidence item.
+
+Do not use these terms interchangeably.
+
+The Digital Evidence Footprint must be a persistent record stored in the backend, not simply a temporary screen or downloadable report.
+
+---
+
+# 10. EVIDENCE VERIFICATION ENGINE
+
+Implement actual SHA-256-based evidence verification.
+
+Workflow:
+
+1. Investigator selects an existing registered evidence record or enters its Evidence ID.
+2. Investigator uploads the evidence copy to be verified.
+3. System validates the uploaded file.
+4. System calculates a fresh SHA-256 hash.
+5. System retrieves the protected reference hash.
+6. System compares both hashes.
+7. System displays the verification result.
+8. System records the verification attempt.
+9. System makes the corresponding PDF report available.
+
+Possible results:
+
+MATCH:
+The newly calculated SHA-256 hash is identical to the registered reference hash.
+
+MISMATCH:
+The newly calculated SHA-256 hash differs from the registered reference hash.
+
+Display:
+
+- Evidence ID.
+- Original reference hash.
+- Newly calculated hash.
+- Verification status.
+- Verification date and time.
+- Investigator details.
+- Clear explanation of the result.
+
+Never overwrite the original reference hash when verification produces a mismatch.
+
+Preserve the original reference record and all previous verification attempts.
+
+A matching hash establishes that the digital content matches the registered reference. It does not independently establish that the evidence was genuine before its initial registration or that its source was trustworthy.
+
+Do not display simulated or randomly generated verification results.
+
+---
+
+# 11. METADATA ANALYSIS
+
+Create a dedicated metadata analysis section.
+
+It should support actual extraction of available metadata from supported files.
+
+Display the results in a clear, organised format.
+
+Include:
+
+- File information.
+- Available timestamps.
+- Device and software information where present.
+- Media properties.
+- Document properties.
+- Missing metadata indicators.
+- Unsupported metadata explanations.
+
+Where technically possible, allow investigators to compare relevant metadata across an original registered item and a submitted copy.
+
+Do not treat metadata alone as proof of authenticity or tampering.
+
+---
+
+# 12. ERROR LEVEL ANALYSIS (ELA)
+
+Implement Error Level Analysis for supported image formats.
+
+The investigator should be able to:
+
+1. Select an image.
+2. Run ELA.
+3. View the resulting analysis image.
+4. Compare the original and analysed image.
+5. View an explanation of the analysis.
+6. Download the analysis output where appropriate.
+
+ELA should only be enabled for suitable image formats.
+
+Important:
+
+- Do not claim that ELA conclusively detects image manipulation.
+- Explain that compression patterns and image processing can produce misleading differences.
+- Clearly communicate that ELA is an investigative aid and requires expert interpretation.
+
+Do not show a fake ELA output.
+
+---
+
+# 13. CHAIN OF CUSTODY
+
+Implement a proper Chain-of-Custody system for every registered evidence item.
+
+This is a critical forensic feature.
+
+Maintain a chronological record of meaningful evidence-handling and verification activities.
+
+Record events such as:
+
+- Evidence registered.
+- Evidence uploaded.
+- Evidence accessed.
+- Evidence verified.
+- Verification report generated.
+- Evidence shared or transferred, if sharing is implemented.
+- Administrative actions affecting the record.
+
+Each event should record:
+
+- Event ID.
+- Evidence ID.
+- User identity.
+- User role.
+- Action performed.
+- Date and time.
+- Relevant event details.
+- Previous event reference where applicable.
+
+SECURITY REQUIREMENTS:
+
+- Normal investigators must not be able to edit or delete previous audit events.
+- Audit events should be append-only through application permissions.
+- Implement a tamper-evident mechanism, such as cryptographic hash chaining between audit events.
+- Protect the audit data through backend access policies.
+- Log administrative activity.
+- Detect and flag inconsistencies in the audit history.
+
+Do not describe a database log as absolutely immutable merely because the frontend does not provide an edit button.
+
+Clearly distinguish between tamper-evident protection and independently verified immutability.
+
+Display the chain-of-custody history as a chronological timeline for each evidence item.
+
+---
+
+# 14. EVIDENCE SEARCH AND FILTERING
+
+Create a functional evidence management page.
+
+Include:
+
+- Search by Evidence ID.
+- Search by file name.
+- Filter by evidence type.
+- Filter by verification status.
+- Filter by registration date.
+- Sort by newest and oldest.
+- Clear filters.
+- Open individual evidence records.
+
+The search and filters must query actual backend records.
+
+Do not use static demonstration data.
+
+Provide pagination or an efficient loading mechanism for large evidence collections.
+
+---
+
+# 15. PDF VERIFICATION REPORT GENERATION
+
+Implement a real PDF report-generation system.
+
+Generate a downloadable report after every verification attempt, whether the result is MATCH or MISMATCH.
+
+The report should have professional EVIDENCE GUARD branding and include:
+
+1. Product logo.
+2. Report title.
+3. Unique report ID.
+4. Evidence ID.
+5. Original file name.
+6. File format and size.
+7. Reference SHA-256 hash.
+8. Newly calculated SHA-256 hash.
+9. Verification result.
+10. Date and time of verification.
+11. Investigator details.
+12. Relevant metadata findings.
+13. Relevant chain-of-custody information.
+14. Technical explanation of the result.
+15. Report-generation timestamp.
+
+Make the PDF clean, readable and professional.
+
+Provide a working Download PDF button.
+
+Reports must be generated using actual evidence and verification records.
+
+Do not create placeholder PDFs or reports containing fabricated information.
+
+Maintain a record of generated reports and associate each report with its verification attempt.
+
+---
+
+# 16. INVESTIGATOR PROFILE
+
+Create an individual investigator profile section.
+
+Include:
+
+- Name.
+- Email.
+- Account information.
+- Account creation date.
+- Account status.
+- Profile editing where permitted.
+- Password management.
+- Logout.
+
+Show the investigator's relevant evidence activity and records.
+
+Users must not be able to modify their role or grant themselves administrative permissions.
+
+---
+
+# 17. DASHBOARD ANALYTICS
+
+All dashboard statistics must come from actual database records.
+
+Investigator dashboard:
+- Total registered evidence.
+- Successful verifications.
+- Mismatches.
+- Recent activity.
+- Recent evidence records.
+
+Creator/Admin dashboard:
+- Total investigators.
+- Active and suspended accounts.
+- Total evidence registrations across the platform.
+- Total verification attempts.
+- Match and mismatch statistics.
+- Recent platform activity.
+
+Update statistics when relevant operations are completed.
+
+Never use hardcoded sample numbers as live statistics.
+
+If there are no records, display a proper empty state.
+
+---
+
+# 18. DATABASE DESIGN
+
+Create a properly structured relational database.
+
+Include suitable tables or equivalent data models for:
+
+- User profiles.
+- User roles and permissions.
+- Evidence records.
+- Evidence storage references.
+- Evidence hashes.
+- Metadata records.
+- Verification attempts.
+- Chain-of-custody events.
+- PDF reports.
+- Administrative audit events.
+
+Establish appropriate relationships and database constraints.
+
+Use unique identifiers, timestamps and ownership relationships.
+
+Implement Row Level Security or equivalent backend access policies.
+
+Ensure that:
+
+- Investigators can access only their authorised records.
+- Investigators cannot access other users' private evidence through direct API calls.
+- Only authorised administrators can access administrative functions.
+- Users cannot modify protected reference hashes or audit history.
+- Public visitors cannot access private evidence files.
+- Private file downloads use appropriately authorised access mechanisms.
+
+Do not rely on frontend visibility restrictions as a substitute for backend security.
+
+---
+
+# 19. ERROR HANDLING AND USER EXPERIENCE
+
+Every operation should have appropriate feedback.
+
+Examples:
+
+- Upload in progress.
+- Upload successful.
+- Upload failed.
+- Evidence registered.
+- Verification in progress.
+- Match found.
+- Mismatch detected.
+- Metadata unavailable.
+- Unsupported file format.
+- Access denied.
+- Session expired.
+- Report generated.
+- Report download failed.
+
+Use clear language that an investigator can understand.
+
+Add confirmation dialogs for sensitive actions.
+
+Do not silently fail.
+
+Do not leave buttons that do nothing.
+
+If an operation fails, explain the reason where possible and provide a safe recovery path.
+
+---
+
+# 20. SECURITY REQUIREMENTS
+
+Security must be considered throughout the application.
+
+Implement:
+
+- Secure authentication.
+- Backend-enforced role-based access control.
+- Database access policies.
+- Private cloud storage.
+- File validation.
+- Server-side hash calculation and verification.
+- Protected reference hashes.
+- Tamper-evident audit logs.
+- Secure sessions.
+- Safe error handling.
+- Input validation.
+- Protection against unauthorised access.
+- Appropriate rate limiting.
+- Secure secrets management.
+
+Do not expose service-role keys, API secrets, private storage credentials or administrator credentials in frontend code.
+
+Do not assume that hiding a button makes an operation secure.
+
+Do not claim that the product is legally certified or forensically admissible without independent validation.
+
+---
+
+# 21. DEVELOPMENT AND IMPLEMENTATION RULES
+
+Follow these rules strictly.
+
+1. Build a new application, not an edit of either reference website.
+2. Implement the complete backend and frontend.
+3. Use actual database records and cloud storage.
+4. Connect every visible interactive element to its real function.
+5. Do not create decorative buttons.
+6. Do not create fake login or registration.
+7. Do not use hardcoded dashboard statistics.
+8. Do not simulate successful evidence verification.
+9. Do not fabricate metadata or analysis results.
+10. Do not create fake PDF reports.
+11. Do not claim a security feature works unless it has actually been implemented.
+12. Do not silently omit complex features.
+13. Do not replace real functionality with placeholders simply to finish the interface.
+14. Preserve original evidence files.
+15. Do not overwrite original reference hashes.
+16. Make the interface responsive.
+17. Use reusable and maintainable components.
+18. Keep the code organised and understandable.
+
+If a feature requires an external service, API, package, environment variable or configuration that is not currently available, explain what is needed.
+
+If a feature cannot be fully implemented, identify the limitation honestly and do not present it as completed.
+
+---
+
+# 22. COMPLETE APPLICATION TESTING
+
+Before declaring the application complete, test the actual user workflows.
+
+TEST 1: Investigator Registration
+- Create a new investigator account.
+- Confirm that the account is saved in the backend.
+- Test login and logout.
+
+TEST 2: Administrator Security
+- Confirm that an investigator cannot access the admin dashboard.
+- Confirm that direct admin URLs are protected.
+- Confirm that unauthorised users cannot grant themselves admin privileges.
+- Confirm that authorised administrators can log in.
+
+TEST 3: Evidence Registration
+- Upload a supported image.
+- Upload a supported video.
+- Upload a supported audio file.
+- Upload a supported document.
+- Confirm file validation and registration.
+- Confirm Evidence ID generation.
+- Confirm SHA-256 calculation.
+- Confirm secure storage.
+
+TEST 4: Successful Verification
+- Register an evidence file.
+- Upload an identical copy for verification.
+- Confirm that the result is MATCH.
+
+TEST 5: Mismatch Verification
+- Register an evidence file.
+- Change its content.
+- Upload the changed copy.
+- Confirm that the result is MISMATCH.
+- Confirm that the original reference hash remains unchanged.
+
+TEST 6: Metadata and ELA
+- Test actual metadata extraction on supported files.
+- Test ELA on supported images.
+- Confirm that unsupported formats are handled correctly.
+
+TEST 7: Chain of Custody
+- Register evidence.
+- Perform verification.
+- Generate a report.
+- Confirm that relevant activities appear in chronological order.
+- Test that unauthorised modification is blocked.
+- Test tamper-evident audit verification.
+
+TEST 8: PDF Reports
+- Generate a MATCH report.
+- Generate a MISMATCH report.
+- Download and open both PDFs.
+- Confirm that the actual hashes and verification details are correct.
+
+TEST 9: Search and Filtering
+- Search for evidence by ID and name.
+- Apply type and status filters.
+- Confirm that the displayed records are correct.
+
+TEST 10: Access Control
+- Test investigator access restrictions.
+- Test unauthorised direct requests.
+- Test access to private storage.
+- Test administrative permissions.
+
+TEST 11: Responsive Design
+- Test desktop, tablet and mobile layouts.
+- Confirm that forms, tables, menus and buttons work properly.
+
+Fix the errors identified during testing wherever possible.
+
+Do not mark a test as passed unless it has actually been performed.
+
+---
+
+# 23. FINAL DELIVERY EXPECTATIONS
+
+Deliver a complete, working EVIDENCE GUARD application with:
+
+- A professional public landing page.
+- Separate Creator/Admin and Investigator dashboards.
+- Secure authentication.
+- Cloud database.
+- Private evidence storage.
+- Evidence registration.
+- SHA-256 hashing.
+- Evidence verification.
+- Digital Evidence Footprint.
+- Metadata analysis.
+- Error Level Analysis.
+- Chain of Custody.
+- Evidence search and filtering.
+- PDF verification reports.
+- User management.
+- Responsive design.
+- Proper access control.
+
+At the end of development, provide a clear implementation summary explaining:
+
+1. What features have been completed.
+2. What backend and storage services are being used.
+3. What database tables have been created.
+4. How the first administrator account is configured.
+5. What environment variables or external services are required.
+6. Which workflows have been tested.
+7. What remains incomplete, if anything.
+8. Any security limitations that require further work.
+
+**FINAL INSTRUCTION:**
+
+Build EVIDENCE GUARD as a genuine, functional digital evidence management and verification product.
+
+Prioritise functionality, security, reliability and usability alongside professional design.
+
+I do not want a beautiful-looking interface with non-functional features.
+
+I want an application in which the features displayed to users actually perform their intended operations.
+
+**IF A FEATURE IS VISIBLE, IT MUST WORK. IF IT IS NOT IMPLEMENTED, DO NOT PRESENT IT AS A COMPLETED FEATURE.**
+
+Take a structured approach to development. Do not sacrifice correctness or security just to complete the interface quickly.
